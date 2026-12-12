@@ -1,15 +1,13 @@
 <div align="center">
 
-<img src="assets/banner.webp" alt="adhd-exam-crammer banner" width="800" />
+<img src="assets/banner.webp" alt="adhd-exam-crammer banner" width="100%" />
 
-<h1>⚡ adhd-exam-crammer</h1>
+<h1 style="font-size: 2.5em; margin: 0.5em 0 0.25em;">⚡ ADHD Exam Crammer</h1>
 
 <p><strong>Stop starring study repos at 2 AM and never opening them. Your exam is in 48 hours—install this in 30 seconds and actually pass.</strong></p>
 
-<p>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" height="20" /></a>
-  <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Standard-Agent%20Skills%20(SKILL.md)-blue" alt="Agent Skills" height="20" /></a>
-  <a href="#30-second-install-pick-your-platform"><img src="https://img.shields.io/badge/Works%20With-Claude%20%7C%20Antigravity%20%7C%20Gemini%20%7C%20ChatGPT-black" alt="Works With" height="20" /></a>
+<p align="center" style="display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap;">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" height="20" style="display: inline-block; height: 20px; width: auto; vertical-align: middle;" /></a> <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Standard-Agent%20Skills%20(SKILL.md)-blue" alt="Agent Skills" height="20" style="display: inline-block; height: 20px; width: auto; vertical-align: middle;" /></a> <a href="#30-second-install-pick-your-platform"><img src="https://img.shields.io/badge/Works%20With-Claude%20%7C%20Antigravity%20%7C%20Gemini%20%7C%20ChatGPT-black" alt="Works With" height="20" style="display: inline-block; height: 20px; width: auto; vertical-align: middle;" /></a>
 </p>
 
 </div>
