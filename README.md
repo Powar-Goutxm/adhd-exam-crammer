@@ -29,20 +29,33 @@ It replies with a 2,000-word essay, a fake 14-day schedule, and "interleaved stu
 | **Starting Friction** | Asks you what you want to learn | Maps your PYQs & tells you the exact order for max marks/min |
 | **Output Size** | Overwhelming walls of text | **1 micro-block per turn** (instant completion dopamine) |
 | **Study Strategy** | Unrealistic interleaving | **Zero interleaving in a crunch** — locks one high-yield cluster at a time |
-| **Exam Readiness** | Generic textbook summaries | Exact PYQ phrasings, ASCII diagrams, tables, formulas & **Common Traps** |
+| **Exam Readiness** | Generic textbook summaries | Pastel visual intuition, exact PYQ phrasings, notes-diagram cues, tables & **Common Traps** |
 | **Retention** | Passive reading illusion | **2-question micro active recall** before you move on |
 
 ---
 
 ## What Every Turn Gives You
 
-Every single topic follows one strict, zero-fluff 5-part format:
+Every single topic follows one strict, zero-fluff 6-part format:
 
-1. **The Core Intuition (10 seconds):** One plain-English analogy so your brain gets *how* it works before touching jargon.
-2. **PYQ Versions Asked:** Exact past-paper phrasings and mark weightages so you recognize the question in the exam hall.
-3. **Actual Answer to Write in Exam:** Copy-ready structure—crisp definition, ASCII block diagram/waveform, comparison table, and derivations.
-4. **Common Exam Trap:** The #1 mistake that silently costs students half-marks.
-5. **Micro Active Recall (2 Questions Max):** Fast retrieval check. Answer them, or just type `next` to keep your momentum alive.
+1. **Progress Header:** `[Block X • Topic Y/Z • Frequency]` so you always feel forward momentum.
+2. **The Core Intuition (10 seconds):** One plain-English analogy so your brain gets *how* it works before touching jargon.
+3. **Visual Intuition (Minimalist Pastel — No ASCII):** A clean, low-noise pastel diagram (SVG/HTML or pastel Mermaid) purely for understanding—always paired with an explicit note that it does **not** replace the standard diagram from your notes/textbook.
+4. **PYQ Versions Asked:** Exact past-paper phrasings and mark weightages so you recognize the question in the exam hall.
+5. **Actual Answer to Write in Exam:** Copy-ready structure—crisp opening definition, which diagram from your notes to draw (plus must-label parts), comparison table or numbered points, and key formulas/rules.
+6. **Common Exam Trap + Micro Active Recall (2 Questions Max):** The #1 mark-losing mistake plus a fast 2-question retrieval check. Answer them, or type `next` / `skip` to keep momentum alive.
+
+```mermaid
+flowchart LR
+    classDef blue fill:#E0F2FE,stroke:#7DD3FC,color:#1E293B
+    classDef pink fill:#FCE7F3,stroke:#F9A8D4,color:#1E293B
+    classDef mint fill:#DCFCE7,stroke:#86EFAC,color:#1E293B
+    classDef amber fill:#FEF3C7,stroke:#FCD34D,color:#1E293B
+
+    A["RS-232: 1 Wire + GND"]:::blue --> B["Noise Shifts Signal"]:::pink --> C["Corrupted Data"]:::pink
+    D["RS-485: Twisted A & B"]:::mint --> E["Equal Noise on Both"]:::amber --> F["Difference Cancels Noise"]:::mint
+```
+*Sample visual intuition aid — never replaces the formal diagram from your notes for the exam.*
 
 ---
 
@@ -54,7 +67,7 @@ Built on the open **Agent Skills standard (`SKILL.md`)**—one folder works acro
 Clone once, then copy the inner `adhd-exam-crammer/` folder into your agent's skills directory:
 
 ```bash
-git clone [https://github.com/Powar-Goutxm/adhd-exam-crammer.git](https://github.com/Powar-Goutxm/adhd-exam-crammer.git)
+git clone https://github.com/Powar-Goutxm/adhd-exam-crammer.git
 ```
 
 * **Antigravity (Global — every workspace):**
@@ -102,6 +115,7 @@ Use the adhd-exam-crammer skill. My exam is on [DATE]. Map all PYQs to my syllab
 
 ### Mid-Session Commands
 * `next` — Mark current topic done and load the next highest-yield topic.
+* `skip` — Defer the current topic to the end of the block and load the next one.
 * `quiz me` — Rapid 3-question recall drill on topics you just finished.
 * `blurting` — Brain-dump everything you remember on a topic; get graded *only* on what you missed.
 
