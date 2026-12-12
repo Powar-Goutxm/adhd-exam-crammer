@@ -1,12 +1,16 @@
 <div align="center">
 
-# ⚡ adhd-exam-crammer
+<img src="assets/banner.webp" alt="adhd-exam-crammer banner" width="800" />
 
-**Stop starring study repos at 2 AM and never opening them. Your exam is in 48 hours—install this in 30 seconds and actually pass.**
+<h1>⚡ adhd-exam-crammer</h1>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Agent Skills](https://img.shields.io/badge/Standard-Agent%20Skills%20(SKILL.md)-blue)](https://agentskills.io)
-[![Works With](https://img.shields.io/badge/Works%20With-Claude%20%7C%20Antigravity%20%7C%20Gemini%20%7C%20ChatGPT-black)](#30-second-install-pick-your-platform)
+<p><strong>Stop starring study repos at 2 AM and never opening them. Your exam is in 48 hours—install this in 30 seconds and actually pass.</strong></p>
+
+<p>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" height="20" /></a>
+  <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Standard-Agent%20Skills%20(SKILL.md)-blue" alt="Agent Skills" height="20" /></a>
+  <a href="#30-second-install-pick-your-platform"><img src="https://img.shields.io/badge/Works%20With-Claude%20%7C%20Antigravity%20%7C%20Gemini%20%7C%20ChatGPT-black" alt="Works With" height="20" /></a>
+</p>
 
 </div>
 
@@ -127,6 +131,8 @@ Use the adhd-exam-crammer skill. My exam is on [DATE]. Map all PYQs to my syllab
 adhd-exam-crammer/
 ├── README.md
 ├── LICENSE
+├── assets/
+│   └── banner.webp
 └── adhd-exam-crammer/          # <-- Copy or zip THIS folder for Agent Skills / Claude
     └── SKILL.md
 ```
